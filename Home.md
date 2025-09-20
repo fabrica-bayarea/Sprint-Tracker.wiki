@@ -1,8 +1,8 @@
-# Novo Trello: Visão Geral do Sistema
+# SprintTracker, Visão Geral do Sistema
 
 ### Introdução
 
-Este documento fornece uma visão geral do **Novo Trello**, uma plataforma colaborativa de gerenciamento de tarefas baseada na metodologia Kanban. O sistema permite que usuários criem quadros, organizem tarefas em listas e movam cartões através de diferentes estágios do fluxo de trabalho.
+Este documento fornece uma visão geral do **Sprint Tracker**, uma plataforma colaborativa de gerenciamento de tarefas baseada na metodologia Kanban. O sistema permite que usuários criem quadros, organizem tarefas em listas e movam cartões através de diferentes estágios do fluxo de trabalho.
 
 O objetivo deste documento é apresentar a arquitetura, as funcionalidades e os principais componentes do sistema para orientar desenvolvedores e outras partes interessadas.
 
